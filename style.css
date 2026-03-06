@@ -302,6 +302,7 @@ h2 {
 .burger-container {
     display: none;
     position: relative;
+    background-color: transparent;
 }
 
 @media (max-width:700px) {
