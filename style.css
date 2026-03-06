@@ -78,7 +78,7 @@ h1 {
 
 .FAQ {
     width: 100vw;
-    height: 70vh;
+    min-height: 70vh;
     display: grid;
     place-items: center;
     background: linear-gradient(rgb(160, 238, 160), rgb(106, 152, 106));
@@ -189,7 +189,7 @@ h2 {
     display: grid;
     place-items: center;
     position: relative;
-    height: 90vh;
+    min-height: 110vh;
 }
 
 .container {
@@ -312,11 +312,11 @@ h2 {
     }
 
     .geiteGalleri {
-        height: 105vh;
+        min-height: 105vh;
     }
 
     .FAQ {
-        height: 65vh;
+        min-height: 65vh;
     }
 
     .FAQ .container {
@@ -328,7 +328,7 @@ h2 {
     }
 
     header {
-        height: 60vh;
+        min-height: 60vh;
     }
 
     .logo {
